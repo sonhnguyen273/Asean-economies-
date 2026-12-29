@@ -21,9 +21,8 @@ Inflation: Japan has deflation while Turkey has hyperinflation. The rest have a 
 Trade: Most all are export-oriented economies. The outlier is Singapore, which has exports of over 200% of GDP only due to its entrepôt status.  
 
 ## Developing, Middle-Income, and Advanced Economies
-Developing: India, Thailand, and Vietnam  
-Middle-Income: China, Turkey, and Malaysia  
-High-Income: Korea, Japan, and Singapore  
+Middle-Income (GDP per capita < 14000): China, Turkey, Thailand, Malaysia, India and Vietnam  
+High-Income (GDP per capita > 14000): Korea, Japan, and Singapore  
 
 ## Key Insights
 - Many Asian countries rely on higher manufacturing output for growth.  
